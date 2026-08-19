@@ -1,0 +1,52 @@
+.edu-section {
+    background: red;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.edu-section h2 {
+    margin-bottom: 25px;
+}
+
+.form-edu {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-edu label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-edu input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.form-edu input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.submitted-info p {
+    margin-bottom: 12px;
+}
